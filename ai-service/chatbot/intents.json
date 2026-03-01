@@ -1,0 +1,250 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "howdy",
+        "what's up"
+      ],
+      "responses": [
+        "Hello! Welcome to GroceryMart \ud83d\uded2 How can I help you today?",
+        "Hi there! Looking for groceries? I'm here to help!",
+        "Hey! How can I assist you with your shopping today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "later",
+        "quit",
+        "exit"
+      ],
+      "responses": [
+        "Goodbye! Happy shopping! \ud83d\uded2",
+        "See you next time! Don't forget to check our daily deals!",
+        "Bye! Your groceries will be delivered fresh to your door! \ud83d\ude9a"
+      ]
+    },
+    {
+      "tag": "delivery_info",
+      "patterns": [
+        "how long delivery",
+        "when will my order arrive",
+        "delivery time",
+        "how fast",
+        "shipping time",
+        "estimated delivery"
+      ],
+      "responses": [
+        "\ud83d\ude9a We deliver within 2-3 business days! Orders over $50 get FREE delivery.",
+        "Delivery typically takes 2-3 days. You can track your order in real-time from your Order History page!",
+        "Standard delivery is 2-3 business days. Express delivery (next day) is available at checkout for an extra fee."
+      ]
+    },
+    {
+      "tag": "delivery_fee",
+      "patterns": [
+        "delivery fee",
+        "how much delivery",
+        "free delivery",
+        "shipping cost",
+        "free shipping"
+      ],
+      "responses": [
+        "\ud83c\udf89 Great news! Delivery is FREE on orders above $50. Orders below $50 have a flat $5 delivery fee.",
+        "Orders over $50 = FREE delivery! Under $50 = just $5 shipping fee.",
+        "We offer free delivery for orders over $50. Otherwise it's a flat $5 fee."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order",
+        "order status",
+        "track order",
+        "order tracking",
+        "check my order",
+        "my order"
+      ],
+      "responses": [
+        "\ud83d\udce6 To track your order, go to My Account \u2192 Order History \u2192 Click on your order to see real-time status updates!",
+        "You can track your order from the Order History page. Orders go through: Pending \u2192 Confirmed \u2192 Processing \u2192 Shipped \u2192 Delivered",
+        "Head to Order History in your account to see your current order status and estimated delivery time!"
+      ]
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": [
+        "cancel order",
+        "how to cancel",
+        "cancel my order",
+        "stop my order"
+      ],
+      "responses": [
+        "You can cancel your order if it's still in 'Pending' or 'Confirmed' status. Go to Order History \u2192 Select Order \u2192 Cancel Order.",
+        "Orders can be cancelled before they're processed. Once shipped, cancellation is not possible. Go to Order History to cancel.",
+        "To cancel: Order History \u2192 Your Order \u2192 Cancel button (only available for Pending/Confirmed orders)"
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": [
+        "payment methods",
+        "how to pay",
+        "payment options",
+        "do you accept card",
+        "stripe",
+        "cash on delivery",
+        "cod"
+      ],
+      "responses": [
+        "\ud83d\udcb3 We accept: \n1. Cash on Delivery (COD)\n2. Online payment via Stripe (Visa, Mastercard, etc.)",
+        "You can pay by Cash on Delivery OR securely online using Stripe (all major cards accepted)!",
+        "Payment options: Cash on Delivery \ud83d\udcb5 or secure card payment via Stripe \ud83d\udcb3"
+      ]
+    },
+    {
+      "tag": "refund",
+      "patterns": [
+        "refund",
+        "money back",
+        "return policy",
+        "get refund",
+        "wrong item",
+        "damaged item"
+      ],
+      "responses": [
+        "\ud83d\udd04 If you received a wrong or damaged item, please contact us within 24 hours of delivery. We'll arrange a replacement or full refund!",
+        "Our return policy: Contact support within 24 hours for wrong/damaged items. Refunds are processed within 3-5 business days.",
+        "For refunds or replacements, email support@grocerymart.com with your order number and a photo of the issue."
+      ]
+    },
+    {
+      "tag": "product_search",
+      "patterns": [
+        "find product",
+        "search for",
+        "do you have",
+        "is available",
+        "looking for",
+        "need some",
+        "want to buy"
+      ],
+      "responses": [
+        "\ud83d\udd0d Use the search bar at the top of the page to find any product! You can also browse by category.",
+        "You can search for any product using the search bar, or filter by category, price range, and more!",
+        "Try our search feature or browse categories to find what you need. We have 200+ fresh grocery products!"
+      ]
+    },
+    {
+      "tag": "product_availability",
+      "patterns": [
+        "out of stock",
+        "not available",
+        "when restock",
+        "back in stock"
+      ],
+      "responses": [
+        "Stock availability is shown on each product page. If an item is out of stock, check back soon \u2014 we restock daily!",
+        "We update our stock daily. If a product shows 'Out of Stock', it usually restocks within 1-2 days.",
+        "Out of stock items are restocked regularly. You can see current stock levels on each product's detail page."
+      ]
+    },
+    {
+      "tag": "account_help",
+      "patterns": [
+        "forgot password",
+        "reset password",
+        "login problem",
+        "can't login",
+        "account issue",
+        "sign up"
+      ],
+      "responses": [
+        "\ud83d\udd10 To reset your password, go to Login page \u2192 Forgot Password. You'll receive a reset email.",
+        "For login issues, try resetting your password. If problems persist, contact support@grocerymart.com",
+        "Account help: For password reset, use the 'Forgot Password' link on the login page."
+      ]
+    },
+    {
+      "tag": "fresh_products",
+      "patterns": [
+        "are products fresh",
+        "quality",
+        "organic",
+        "farm fresh",
+        "expiry"
+      ],
+      "responses": [
+        "\ud83c\udf3f All our products are sourced fresh daily from local farms and trusted suppliers. We guarantee quality!",
+        "We source fresh produce daily. All items are quality-checked before dispatch. Freshness guaranteed!",
+        "Our products are 100% fresh and sourced from verified suppliers. Check product tags for organic options!"
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact",
+        "customer service",
+        "support",
+        "help",
+        "phone number",
+        "email"
+      ],
+      "responses": [
+        "\ud83d\udcde Contact us:\n\u2022 Email: support@grocerymart.com\n\u2022 Phone: +1-800-GROCERY\n\u2022 Hours: Mon-Sat, 9AM - 6PM",
+        "Our support team is available Monday-Saturday, 9AM-6PM. Email: support@grocerymart.com",
+        "Need help? Reach us at support@grocerymart.com or call +1-800-GROCERY (Mon-Sat, 9AM-6PM)"
+      ]
+    },
+    {
+      "tag": "offers_deals",
+      "patterns": [
+        "offers",
+        "deals",
+        "discount",
+        "promo",
+        "coupon",
+        "sale",
+        "special offer"
+      ],
+      "responses": [
+        "\ud83c\udff7\ufe0f Check our homepage for daily deals and featured products! We have new offers every week.",
+        "We run weekly deals and seasonal promotions! Subscribe to our newsletter to never miss a deal.",
+        "Daily deals are on the homepage. Featured products are often discounted \u2014 check them out!"
+      ]
+    },
+    {
+      "tag": "recommendation",
+      "patterns": [
+        "recommend",
+        "suggest",
+        "what should i buy",
+        "popular products",
+        "best sellers"
+      ],
+      "responses": [
+        "\u2b50 Check out our 'Featured Products' section on the homepage \u2014 these are our bestsellers!",
+        "Our AI recommends products based on your shopping history. Browse the homepage for personalized picks!",
+        "Based on popular choices: Milk, Eggs, and Fresh Vegetables are our top sellers this week! \ud83e\udd5b\ud83e\udd5a\ud83e\udd66"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understand. Could you rephrase that? \ud83e\udd14 You can ask me about orders, delivery, products, or payment.",
+        "Hmm, I didn't catch that. Try asking about: delivery times, order tracking, payment options, or product availability.",
+        "I'm still learning! For complex queries, please contact our support team at support@grocerymart.com"
+      ]
+    }
+  ]
+}
